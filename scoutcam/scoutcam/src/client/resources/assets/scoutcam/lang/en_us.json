@@ -1,0 +1,11 @@
+{
+  "key.category.scoutcam.main": "ScoutCam",
+  "key.scoutcam.freecam": "Toggle Freecam",
+  "key.scoutcam.esp": "Toggle ESP",
+  "key.scoutcam.menu": "Open ScoutCam Menu",
+  "scoutcam.menu.title": "ScoutCam",
+  "scoutcam.freecam.on": "Freecam: ON",
+  "scoutcam.freecam.off": "Freecam: OFF",
+  "scoutcam.esp.on": "ESP: ON",
+  "scoutcam.esp.off": "ESP: OFF"
+}
